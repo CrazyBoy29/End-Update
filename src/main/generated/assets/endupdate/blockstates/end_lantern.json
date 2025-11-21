@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "endupdate:block/end_lantern"
+    },
+    "hanging=true": {
+      "model": "endupdate:block/end_lantern_hanging"
+    }
+  }
+}

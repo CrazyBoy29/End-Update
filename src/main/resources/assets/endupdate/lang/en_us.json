@@ -1,0 +1,32 @@
+{
+  "item.endupdate.enderite_ingot": "Enderite Ingot",
+
+  "item.endupdate.enderite_sword": "Enderite Sword",
+  "item.endupdate.enderite_axe": "Enderite Axe",
+  "item.endupdate.enderite_pickaxe": "Enderite Pickaxe",
+  "item.endupdate.enderite_shovel": "Enderite Shovel",
+  "item.endupdate.enderite_hoe": "Enderite Hoe",
+
+  "item.endupdate.enderite_boots": "Enderite Boots",
+  "item.endupdate.enderite_leggings": "Enderite Leggings",
+  "item.endupdate.enderite_chestplate": "Enderite Chestplate",
+  "item.endupdate.enderite_helmet": "Enderite Helmet",
+
+
+  "block.endupdate.end_grass_block": "End Grass Block",
+  "block.endupdate.endstone_pillar": "End Stone Pillar",
+  "block.endupdate.smooth_endstone": "Smooth End Stone",
+  "block.endupdate.cracked_endstone": "Cracked End Stone",
+  "block.endupdate.endslate": "Endslate",
+  "block.endupdate.packed_end_soil": "Packed End Soil",
+  "block.endupdate.end_soil": "End Soil",
+  "block.endupdate.end_soil_bricks": "End Soil Bricks",
+  "block.endupdate.end_lantern": "End Lantern",
+
+  "block.endupdate.end_soil_bricks_wall": "End Soil Brick Wall",
+  "block.endupdate.end_soil_bricks_stairs": "End Soil Brick Stair",
+  "block.endupdate.end_soil_bricks_slab": "End Soil Brick Slab",
+
+
+  "itemgroup.endupdate.end_update_items": "End Update Items"
+}

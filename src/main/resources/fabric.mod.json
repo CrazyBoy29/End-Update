@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "endupdate",
+	"version": "${version}",
+	"name": "End Update",
+	"description": "This is an End Update by Crazy_Boy29!",
+	"authors": [
+		"Crazy_Boy29!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/endupdate/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.crazy_boy29.endupdate.EndUpdate"
+		],
+		"fabric-datagen": [
+			"net.crazy_boy29.endupdate.EndUpdateDataGenerator"
+		],
+		"client": [
+			"net.crazy_boy29.endupdate.EndUpdateClient"
+		],
+		"terrablender": [
+			"net.crazy_boy29.endupdate.world.biome.ModTerrablenderAPI"
+		]
+	},
+	"mixins": [
+		"endupdate.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

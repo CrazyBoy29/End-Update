@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "endupdate:block/end_soil_bricks",
+    "side": "endupdate:block/end_soil_bricks",
+    "top": "endupdate:block/end_soil_bricks"
+  }
+}
