@@ -24,6 +24,8 @@ public class ModItemGroups {
                         entries.add(ModItems.ENDERITE_SHOVEL);
                         entries.add(ModItems.ENDERITE_HOE);
 
+                        entries.add(ModItems.END_BRUTE_SPAWN_EGG);
+
                         entries.add(ModItems.ENDERITE_HELMET);
                         entries.add(ModItems.ENDERITE_CHESTPLATE);
                         entries.add(ModItems.ENDERITE_LEGGINGS);

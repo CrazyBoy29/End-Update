@@ -1,4 +1,4 @@
-// 1.21	2025-11-21T18:31:57.5087505	End Update/Model Definitions
+// 1.21	2025-11-22T09:16:39.2717595	End Update/Model Definitions
 145672f584dc8e8435c885428bfbf60694991e87 assets\endupdate\models\item\enderite_helmet_iron_trim.json
 4da6f4296f2eacbde9fe4a28131edd9fed9fed73 assets\endupdate\models\item\enderite_leggings_lapis_trim.json
 b5eadca2968bf7f74e6d8331f0dbec1e7c564d98 assets\endupdate\models\item\enderite_helmet_redstone_trim.json
@@ -66,8 +66,8 @@ c8b956ceba57092cc0b89f79941a3e62c010a7d2 assets\endupdate\models\block\endstone_
 f6713368f18c96bd0e2779e4a7cef3ef15c73913 assets\endupdate\models\item\enderite_leggings_iron_trim.json
 dc40154645d342ccfecaf8969f91d9edd7d18203 assets\endupdate\blockstates\end_soil_bricks_wall.json
 4df4ec5cadc849095db11009fe844cb11a00f098 assets\endupdate\models\item\enderite_helmet_diamond_trim.json
-b7c6532c9f866c0b70a061b8eccad5d54de740c9 assets\endupdate\models\item\endslate.json
 78b9a6a60fbe0a407e81f3438895f3e926577815 assets\endupdate\models\item\enderite_chestplate_amethyst_trim.json
+b7c6532c9f866c0b70a061b8eccad5d54de740c9 assets\endupdate\models\item\endslate.json
 ed5826ee965768f8fef61f1c73ac92df91068adf assets\endupdate\models\item\enderite_chestplate_netherite_trim.json
 9d2d15408fd356883f76676532b12a6592e8af35 assets\endupdate\models\block\end_soil.json
 80e9aa49e136108343603d6f5e517c858938fdb1 assets\endupdate\models\item\enderite_boots_gold_trim.json
@@ -84,6 +84,7 @@ a47ee48eaf4247ab2851f4b66163139453d308ed assets\endupdate\models\item\enderite_h
 7cb1903fe304940031f3926ffdd238615672187e assets\endupdate\blockstates\cracked_endstone.json
 ae99964132a9a6f327badafb2d979192c9be3332 assets\endupdate\models\block\end_soil_bricks_wall_post.json
 06a8e433e90ebfc9c43a9331ca54cb95fddf99a6 assets\endupdate\blockstates\endslate.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets\endupdate\models\item\end_brute_spawn_egg.json
 1720dad5ce3b8e01198a59c9e1fb903eef9f4056 assets\endupdate\models\item\enderite_leggings_diamond_trim.json
 337a4a479112ec855b289221c8fec13fcd7d1c45 assets\endupdate\models\item\end_soil_bricks_wall.json
 8bd85ad886d2b841567f473b06281fd23033782d assets\endupdate\models\item\enderite_boots_lapis_trim.json

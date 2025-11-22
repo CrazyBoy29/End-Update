@@ -27,13 +27,20 @@
         "maxCount": 5,
         "minCount": 1,
         "weight": 3
+      },
+      {
+        "type": "endupdate:end_brute",
+        "maxCount": 7,
+        "minCount": 1,
+        "weight": 4
       }
     ],
     "misc": [],
     "monster": [],
     "underground_water_creature": [],
     "water_ambient": [],
-    "water_creature": []
+    "water_creature": [],
+    "surface_rule": "endupdate:end_soil_top"
   },
   "temperature": 0.7
 }

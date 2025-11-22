@@ -2,6 +2,7 @@ package net.crazy_boy29.endupdate.item;
 
 
 import net.crazy_boy29.endupdate.EndUpdate;
+import net.crazy_boy29.endupdate.entity.ModEntities;
 import net.crazy_boy29.endupdate.item.custom.ModArmorItem;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.item.*;
@@ -43,6 +44,9 @@ public class ModItems {
     public static final Item ENDERITE_HELMET = registerItem("enderite_helmet",
             new ArmorItem(ModArmorMaterials.ENDERITE_ARMOR_MATERIAL, ArmorItem.Type.HELMET, new Item.Settings()
                     .maxDamage(ArmorItem.Type.HELMET.getMaxDamage(41))));
+
+    public static final Item END_BRUTE_SPAWN_EGG = registerItem("end_brute_spawn_egg",
+            new SpawnEggItem(ModEntities.END_BRUTE, 0xFFFFFF, 0xFEAAFF, new Item.Settings()));
 
 
     private static Item registerItem(String name, Item item) {

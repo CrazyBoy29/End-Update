@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:surface_rule",
+  "sequence": [
+    {
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": ["endupdate:end_wilds"]
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+          "Name": "endupdate:end_grass_block"
+        }
+      }
+    },
+    {
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": {
+          "Name": "minecraft:end_stone"
+        }
+      }
+    }
+  ]
+}

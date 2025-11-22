@@ -7,6 +7,8 @@
   "item.endupdate.enderite_shovel": "Enderite Shovel",
   "item.endupdate.enderite_hoe": "Enderite Hoe",
 
+  "item.endupdate.end_brute_spawn_egg": "End Brute Spawn Egg",
+
   "item.endupdate.enderite_boots": "Enderite Boots",
   "item.endupdate.enderite_leggings": "Enderite Leggings",
   "item.endupdate.enderite_chestplate": "Enderite Chestplate",
@@ -27,6 +29,7 @@
   "block.endupdate.end_soil_bricks_stairs": "End Soil Brick Stair",
   "block.endupdate.end_soil_bricks_slab": "End Soil Brick Slab",
 
+  "entity.endupdate.end_brute": "End Brute",
 
   "itemgroup.endupdate.end_update_items": "End Update Items"
 }

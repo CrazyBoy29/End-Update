@@ -2,6 +2,7 @@ package net.crazy_boy29.endupdate.entity.custom;
 
 import net.minecraft.entity.AnimationState;
 import net.minecraft.entity.EntityType;
+import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.ai.goal.ActiveTargetGoal;
 import net.minecraft.entity.ai.goal.LookAroundGoal;
 import net.minecraft.entity.ai.goal.MeleeAttackGoal;
@@ -18,6 +19,8 @@ public class EndButeEntity extends HostileEntity {
 
     public final AnimationState idleAnimationState = new AnimationState();
     private int idleAnimationTimeout = 0;
+    public final AnimationState attackAnimationState = new AnimationState();
+
 
 
     public EndButeEntity(EntityType<? extends HostileEntity> entityType, World world) {
@@ -37,9 +40,9 @@ public class EndButeEntity extends HostileEntity {
 
     public static DefaultAttributeContainer.Builder createAttributes() {
         return MobEntity.createMobAttributes()
-                .add(EntityAttributes.GENERIC_MAX_HEALTH, 25)
-                .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 5)
-                .add(EntityAttributes.GENERIC_ATTACK_DAMAGE, 2)
+                .add(EntityAttributes.GENERIC_MAX_HEALTH, 65)
+                .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.33f)
+                .add(EntityAttributes.GENERIC_ATTACK_DAMAGE, 7)
                 .add(EntityAttributes.GENERIC_FOLLOW_RANGE, 30)
 
                 ;
@@ -54,6 +57,17 @@ public class EndButeEntity extends HostileEntity {
         }
     }
 
+    private boolean attacking = false;
+
+    public void setAttacking(boolean attacking) {
+        this.attacking = attacking;
+    }
+
+    public boolean isAttacking() {
+        return this.attacking;
+    }
+
+
     @Override
     public void tick() {
         super.tick();
@@ -61,5 +75,12 @@ public class EndButeEntity extends HostileEntity {
         if (this.getWorld().isClient()) {
             this.setupAnimationStates();
         }
+
+        if (this.attacking) {
+            if (this.age % 10 == 0) {
+                this.setAttacking(false);
+            }
+        }
+
     }
 }

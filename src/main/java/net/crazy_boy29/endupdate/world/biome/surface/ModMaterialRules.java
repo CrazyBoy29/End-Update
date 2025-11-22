@@ -12,7 +12,6 @@ public class ModMaterialRules {
 
     private static final MaterialRules.MaterialRule END_GRASS = makeStateRule(ModBlocks.END_GRASS_BLOCK);
     private static final MaterialRules.MaterialRule END_SOIL = makeStateRule(ModBlocks.END_SOIL);
-    private static final MaterialRules.MaterialRule PACKED_END_SOIL = makeStateRule(ModBlocks.PACKED_END_SOIL);
     private static final MaterialRules.MaterialRule END_STONE = makeStateRule(Blocks.END_STONE);
 
     public static MaterialRules.MaterialRule makeRules() {
@@ -34,7 +33,7 @@ public class ModMaterialRules {
                         endSoilSurface
                 ),
 
-                END_STONE
+                END_GRASS
         );
     }
 
