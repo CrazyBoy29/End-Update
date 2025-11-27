@@ -2,6 +2,7 @@ package net.crazy_boy29.endupdate.block;
 
 import net.crazy_boy29.endupdate.EndUpdate;
 import net.crazy_boy29.endupdate.block.custom.EndLanternBlock;
+import net.crazy_boy29.endupdate.world.tree.ModSaplingGenerator;
 import net.fabricmc.fabric.api.block.v1.FabricBlock;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
@@ -58,6 +59,25 @@ public class ModBlocks {
                     .luminance(state -> 14)
                     .nonOpaque()
             ));
+
+
+    public static final Block CHORUS_LOG = registerBlock("chorus_log",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_LOG)));
+    public static final Block CHORUS_WOOD = registerBlock("chorus_wood",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_WOOD)));
+    public static final Block STRIPPED_CHORUS_LOG = registerBlock("stripped_chorus_log",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.STRIPPED_OAK_LOG)));
+    public static final Block STRIPPED_CHORUS_WOOD = registerBlock("stripped_chorus_wood",
+            new PillarBlock(AbstractBlock.Settings.copy(Blocks.STRIPPED_OAK_WOOD)));
+
+    public static final Block CHORUS_PLANKS = registerBlock("chorus_planks",
+            new Block(AbstractBlock.Settings.copy(Blocks.OAK_PLANKS)));
+    public static final Block CHORUS_LEAVES = registerBlock("chorus_leaves",
+            new LeavesBlock(AbstractBlock.Settings.copy(Blocks.OAK_LEAVES)));
+
+    public static final Block CHORUS_SAPLING = registerBlock("chorus_sapling",
+            new SaplingBlock(ModSaplingGenerator.CHORUS, AbstractBlock.Settings.copy(Blocks.OAK_SAPLING)));
+
 
 
     public static final Block END_SOIL_BRICKS_STAIRS = registerBlock("end_soil_bricks_stairs",

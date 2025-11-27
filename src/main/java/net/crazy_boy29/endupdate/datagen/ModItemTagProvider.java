@@ -1,8 +1,10 @@
 package net.crazy_boy29.endupdate.datagen;
 
+import net.crazy_boy29.endupdate.block.ModBlocks;
 import net.crazy_boy29.endupdate.item.ModItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
+import net.minecraft.item.Item;
 import net.minecraft.registry.RegistryWrapper;
 import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.registry.tag.ItemTags;
@@ -33,5 +35,16 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(ModItems.ENDERITE_HOE);
         getOrCreateTagBuilder(ItemTags.SHOVELS)
                 .add(ModItems.ENDERITE_SHOVEL);
+
+        getOrCreateTagBuilder(ItemTags.LOGS_THAT_BURN)
+                .add(ModBlocks.CHORUS_LOG.asItem())
+                .add(ModBlocks.STRIPPED_CHORUS_LOG.asItem())
+                .add(ModBlocks.CHORUS_WOOD.asItem())
+                .add(ModBlocks.STRIPPED_CHORUS_WOOD.asItem())
+        ;
+
+        getOrCreateTagBuilder(ItemTags.PLANKS)
+                .add(ModBlocks.CHORUS_PLANKS.asItem());
+
     }
 }

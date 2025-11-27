@@ -25,6 +25,14 @@
   "block.endupdate.end_soil_bricks": "End Soil Bricks",
   "block.endupdate.end_lantern": "End Lantern",
 
+  "block.endupdate.chorus_log": "Chorus Log",
+  "block.endupdate.stripped_chorus_log": "Stripped Chorus Log",
+  "block.endupdate.chorus_wood": "Chorus Wood",
+  "block.endupdate.stripped_chorus_wood": "Stripped Chorus Wood",
+  "block.endupdate.chorus_plank": "Chorus Planks",
+  "block.endupdate.chorus_sapling": "Chorus Sapling",
+  "block.endupdate.chorus_leaves": "Chorus Leaves",
+
   "block.endupdate.end_soil_bricks_wall": "End Soil Brick Wall",
   "block.endupdate.end_soil_bricks_stairs": "End Soil Brick Stair",
   "block.endupdate.end_soil_bricks_slab": "End Soil Brick Slab",

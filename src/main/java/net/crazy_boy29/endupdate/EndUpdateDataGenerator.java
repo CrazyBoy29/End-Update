@@ -22,7 +22,7 @@ public class EndUpdateDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(ModItemTagProvider::new);
         pack.addProvider(ModRegistryDataGenerator::new);
         pack.addProvider(ModChestLootTableProvider::new);
-        pack.addProvider(ModWorldGeneration::new);
+        pack.addProvider(ModWorldGenerator::new);
 
 	}
 

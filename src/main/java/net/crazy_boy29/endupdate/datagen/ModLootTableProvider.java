@@ -37,6 +37,16 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.END_SOIL_BRICKS_STAIRS);
         addDrop(ModBlocks.END_SOIL_BRICKS_SLAB, slabDrops(ModBlocks.END_SOIL_BRICKS_SLAB));
         addDrop(ModBlocks.END_SOIL_BRICKS_WALL);
+        addDrop(ModBlocks.CHORUS_PLANKS);
+        addDrop(ModBlocks.CHORUS_LOG);
+        addDrop(ModBlocks.STRIPPED_CHORUS_LOG);
+        addDrop(ModBlocks.CHORUS_WOOD);
+        addDrop(ModBlocks.STRIPPED_CHORUS_WOOD);
+        addDrop(ModBlocks.CHORUS_SAPLING);
+
+
+        addDrop(ModBlocks.CHORUS_LEAVES, leavesDrops(ModBlocks.CHORUS_LEAVES, ModBlocks.CHORUS_SAPLING, 0.0625f));
+
 
         // addDrop(ModBlocks.ORE_BLOCK, oreDrops(ModBlocks.ORE_BLOCK, ModItems.ORE_ITEM));
         // addDrop(ModBlocks.ORE_BLOCK, multipleOreDrops(ModBlocks.ORE_BLOCK, ModItems.ORE_ITEM, minValue, maxValue));

@@ -41,6 +41,13 @@ public class ModItemGroups {
                         entries.add(ModBlocks.END_SOIL_BRICKS);
                         entries.add(ModBlocks.END_LANTERN);
 
+                        entries.add(ModBlocks.CHORUS_PLANKS);
+                        entries.add(ModBlocks.CHORUS_SAPLING);
+                        entries.add(ModBlocks.CHORUS_LOG);
+                        entries.add(ModBlocks.STRIPPED_CHORUS_LOG);
+                        entries.add(ModBlocks.CHORUS_WOOD);
+                        entries.add(ModBlocks.STRIPPED_CHORUS_WOOD);
+
                         entries.add(ModBlocks.END_SOIL_BRICKS_STAIRS);
                         entries.add(ModBlocks.END_SOIL_BRICKS_SLAB);
                         entries.add(ModBlocks.END_SOIL_BRICKS_WALL);

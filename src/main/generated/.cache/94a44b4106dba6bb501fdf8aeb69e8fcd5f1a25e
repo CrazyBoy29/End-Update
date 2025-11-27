@@ -1,13 +1,20 @@
-// 1.21	2025-11-22T09:16:39.2762742	End Update/Block Loot Tables
+// 1.21	2025-11-27T19:27:33.1298577	End Update/Block Loot Tables
 5002bd45a86bfbc82c849e33f93fc3674763a587 data\endupdate\loot_table\blocks\cracked_endstone.json
 19d73d0d6d3feef4b4ff4e32d6b4cdf08a26849e data\endupdate\loot_table\blocks\end_grass_block.json
+0213afc7129110c7ea79bce9791bf9fcaba8092c data\endupdate\loot_table\blocks\chorus_log.json
 8c538dd9ba71c795e4113a7bd49173091d22e066 data\endupdate\loot_table\blocks\end_soil_bricks_stairs.json
 76bb4986444b5d7bed3ebf6b4ec95a65821aafd8 data\endupdate\loot_table\blocks\end_lantern.json
+16891cd425645a9eb91582d3c1ab75ee4bf6342a data\endupdate\loot_table\blocks\chorus_planks.json
+403e2657faa2ff5bb22f8e3b1e409e5cbc885d46 data\endupdate\loot_table\blocks\chorus_wood.json
 7d0426f4b345af012e131ec15b748f2b9ae9bba8 data\endupdate\loot_table\blocks\packed_end_soil.json
 9cc37fa7202f45b14431a0b03f6eeb852b723c9e data\endupdate\loot_table\blocks\endslate.json
+d4291c50f4f468ea409b071f17365265a51270f4 data\endupdate\loot_table\blocks\chorus_leaves.json
 6da7255b9a8a014ee6028bff42c13a24545a2404 data\endupdate\loot_table\blocks\end_soil_bricks_slab.json
+794b0bf189c79351e45cca2988e86ae00970d9c6 data\endupdate\loot_table\blocks\chorus_sapling.json
 1f41c0076d848bae6e8f5850529a3d6b9591a610 data\endupdate\loot_table\blocks\endstone_pillar.json
 c0c9653744e83fc5fbfea1e2c06ffd231bb6b210 data\endupdate\loot_table\blocks\end_soil_bricks.json
 af8683bdc8e9916f9ac1caacfa86b2f66adab2f2 data\endupdate\loot_table\blocks\smooth_endstone.json
 add8d32b1e68facde3ec40395c93024d714cbe8d data\endupdate\loot_table\blocks\end_soil_bricks_wall.json
+5cc24d4249057147ea36be6c54b2904ed6c1973e data\endupdate\loot_table\blocks\stripped_chorus_log.json
 6ef3910f4de97491038014a95a045e958794bb4c data\endupdate\loot_table\blocks\end_soil.json
+f76dd53b2267d0691baf404ba4a5f1aadfb1a692 data\endupdate\loot_table\blocks\stripped_chorus_wood.json

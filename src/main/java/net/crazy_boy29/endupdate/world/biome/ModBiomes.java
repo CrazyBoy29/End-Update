@@ -16,6 +16,7 @@ import net.minecraft.world.biome.GenerationSettings;
 import net.minecraft.world.biome.SpawnSettings;
 import net.minecraft.world.gen.GenerationStep;
 import net.minecraft.world.gen.feature.DefaultBiomeFeatures;
+import net.minecraft.world.gen.feature.EndPlacedFeatures;
 import net.minecraft.world.gen.feature.VegetationPlacedFeatures;
 
 public class ModBiomes {
@@ -29,13 +30,17 @@ public class ModBiomes {
         context.register(SOIL_LAND, soilLand(context));
     }
 
-    public static void globalOverworldGeneration(GenerationSettings.LookupBackedBuilder builder) {
+    public static void globalENDGeneration(GenerationSettings.LookupBackedBuilder builder) {
+
+        builder.feature(GenerationStep.Feature.SURFACE_STRUCTURES, EndPlacedFeatures.END_GATEWAY_RETURN);
+        builder.feature(GenerationStep.Feature.VEGETAL_DECORATION, EndPlacedFeatures.CHORUS_PLANT);
+
+
     }
 
     public static Biome endWilds(Registerable<Biome> context) {
         SpawnSettings.Builder spawnBuilder = new SpawnSettings.Builder();
 
-        spawnBuilder.spawn(SpawnGroup.CREATURE, new SpawnSettings.SpawnEntry(EntityType.ENDERMITE, 3, 4, 4));
         spawnBuilder.spawn(SpawnGroup.CREATURE, new SpawnSettings.SpawnEntry(EntityType.ENDERMAN, 3, 1, 5));
         spawnBuilder.spawn(SpawnGroup.CREATURE, new SpawnSettings.SpawnEntry(ModEntities.END_BRUTE, 4, 1, 7));
 
@@ -43,21 +48,22 @@ public class ModBiomes {
                 new GenerationSettings.LookupBackedBuilder(context.getRegistryLookup(RegistryKeys.PLACED_FEATURE),
                         context.getRegistryLookup(RegistryKeys.CONFIGURED_CARVER));
 
-        globalOverworldGeneration(biomeBuilder);
+        globalENDGeneration(biomeBuilder);
 
         return new Biome.Builder()
-                .precipitation(true)
-                .downfall(0.4f)
+                .precipitation(false)
+                .downfall(0f)
                 .temperature(0.7f)
                 .generationSettings(biomeBuilder.build())
                 .spawnSettings(spawnBuilder.build())
                 .effects((new BiomeEffects.Builder())
-                        .waterColor(0x3F76E4)
-                        .waterFogColor(0xA080A0)
+                        .waterColor(0xe82e3b)
+                        .waterFogColor(0xbf1b26)
                         .skyColor(0x30c918)
-                        .grassColor(0x8EB971)
-                        .foliageColor(0x71A74D)
-                        .fogColor(0xA080A0)
+                        .grassColor(0x7f03fc)
+                        .foliageColor(0xd203fc)
+                        .fogColor(0x22a1e6)
+                        .moodSound(BiomeMoodSound.CAVE)
                         .build())
                 .build();
     }
@@ -73,7 +79,7 @@ public class ModBiomes {
                 new GenerationSettings.LookupBackedBuilder(context.getRegistryLookup(RegistryKeys.PLACED_FEATURE),
                         context.getRegistryLookup(RegistryKeys.CONFIGURED_CARVER));
 
-        globalOverworldGeneration(biomeBuilder);
+        globalENDGeneration(biomeBuilder);
 
         return new Biome.Builder()
                 .precipitation(true)
@@ -82,12 +88,13 @@ public class ModBiomes {
                 .generationSettings(biomeBuilder.build())
                 .spawnSettings(spawnBuilder.build())
                 .effects((new BiomeEffects.Builder())
-                        .waterColor(0x3F76E4)
-                        .waterFogColor(0xA080A0)
+                        .waterColor(0xe82e3b)
+                        .waterFogColor(0xbf1b26)
                         .skyColor(0x30c918)
-                        .grassColor(0x8EB971)
-                        .foliageColor(0x71A74D)
-                        .fogColor(0xA080A0)
+                        .grassColor(0x7f03fc)
+                        .foliageColor(0xd203fc)
+                        .fogColor(0x22a1e6)
+                        .moodSound(BiomeMoodSound.CAVE)
                         .build())
                 .build();
     }

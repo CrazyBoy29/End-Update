@@ -31,5 +31,13 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
         getOrCreateTagBuilder(BlockTags.WALLS).add(ModBlocks.END_SOIL_BRICKS_WALL);
 
+        getOrCreateTagBuilder(BlockTags.LOGS_THAT_BURN)
+                .add(ModBlocks.CHORUS_LOG)
+                .add(ModBlocks.STRIPPED_CHORUS_LOG)
+                .add(ModBlocks.CHORUS_WOOD)
+                .add(ModBlocks.STRIPPED_CHORUS_WOOD)
+
+                ;
+
     }
 }

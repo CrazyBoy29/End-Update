@@ -31,6 +31,13 @@ public class ModModelProvider extends FabricModelProvider {
         endSoilBricksPool.slab(ModBlocks.END_SOIL_BRICKS_SLAB);
         endSoilBricksPool.wall(ModBlocks.END_SOIL_BRICKS_WALL);
 
+        blockStateModelGenerator.registerLog(ModBlocks.CHORUS_LOG).log(ModBlocks.CHORUS_LOG).wood(ModBlocks.CHORUS_WOOD);
+        blockStateModelGenerator.registerLog(ModBlocks.STRIPPED_CHORUS_LOG).log(ModBlocks.STRIPPED_CHORUS_LOG).wood(ModBlocks.STRIPPED_CHORUS_WOOD);
+
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHORUS_PLANKS);
+        blockStateModelGenerator.registerSingleton(ModBlocks.CHORUS_LEAVES, TexturedModel.LEAVES);
+        blockStateModelGenerator.registerTintableCrossBlockState(ModBlocks.CHORUS_SAPLING, BlockStateModelGenerator.TintType.NOT_TINTED);
+
 
     }
 
