@@ -1,4 +1,4 @@
-// 1.21	2025-11-27T19:27:33.1168547	End Update/Model Definitions
+// 1.21	2025-11-28T13:17:51.9921968	End Update/Model Definitions
 145672f584dc8e8435c885428bfbf60694991e87 assets\endupdate\models\item\enderite_helmet_iron_trim.json
 4da6f4296f2eacbde9fe4a28131edd9fed9fed73 assets\endupdate\models\item\enderite_leggings_lapis_trim.json
 b5eadca2968bf7f74e6d8331f0dbec1e7c564d98 assets\endupdate\models\item\enderite_helmet_redstone_trim.json
@@ -79,8 +79,8 @@ cbf663c336364e6493d29d4ba7f691b310e4d95f assets\endupdate\models\item\enderite_c
 863ce27f03d06814afc6290b8ba6fcd0b4d6aa5f assets\endupdate\models\block\end_soil_bricks_slab.json
 bf85d60d16a8c8ccc34389b4afba2850978f60cb assets\endupdate\models\block\end_soil_bricks_wall_side_tall.json
 605b7d00fd8a699249b0dbdb0bfaf5594c949b37 assets\endupdate\models\item\enderite_chestplate_emerald_trim.json
-8211c5d74a6cfffefeda3f07e8a9680f71564cc9 assets\endupdate\models\item\enderite_boots.json
 4ab36829046fc18f6aec33c7910527754478f8d4 assets\endupdate\models\item\enderite_leggings_gold_trim.json
+8211c5d74a6cfffefeda3f07e8a9680f71564cc9 assets\endupdate\models\item\enderite_boots.json
 36f1678276a6f714cd501d3801eedb43f276f90d assets\endupdate\models\block\stripped_chorus_log_horizontal.json
 5abf34795a45aeb7b8338417a16b83be8c7a8fd4 assets\endupdate\models\item\end_soil.json
 1bef1a46bc00b54dac1b9220e53feaadde3c7bd3 assets\endupdate\models\item\enderite_chestplate_lapis_trim.json
@@ -92,8 +92,8 @@ ec4640ae99c82afbb7547c1b74fc166d5da43255 assets\endupdate\blockstates\smooth_end
 c40c4ecece30e67589c82aa1f8b79721d520e033 assets\endupdate\models\item\enderite_leggings_amethyst_trim.json
 347bf25022167d56c3309e6ff10ca32ebe037a85 assets\endupdate\models\item\enderite_helmet_quartz_trim.json
 76ef61b7b459e410c29010afd358883fe9e53114 assets\endupdate\models\item\enderite_chestplate.json
-fe04cd9cb93ca8488e772917bf9d50fad3b55010 assets\endupdate\blockstates\packed_end_soil.json
 f7f853d8fdb5dbd3bc5d69d7dbc874f27829a10a assets\endupdate\blockstates\chorus_wood.json
+fe04cd9cb93ca8488e772917bf9d50fad3b55010 assets\endupdate\blockstates\packed_end_soil.json
 53560b0f01cb3a0b2ec84c8f52a95fba289120a7 assets\endupdate\models\block\end_soil_bricks_stairs_outer.json
 39ee96eb022316e075c5ac5f4cb248ecd92fa631 assets\endupdate\models\block\stripped_chorus_wood.json
 685260162e832af614ea4868b9f4e6e06c4b33e9 assets\endupdate\models\item\enderite_axe.json

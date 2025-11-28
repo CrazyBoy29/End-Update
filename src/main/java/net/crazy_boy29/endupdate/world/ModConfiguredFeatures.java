@@ -7,13 +7,18 @@ import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.intprovider.ConstantIntProvider;
+import net.minecraft.util.math.intprovider.UniformIntProvider;
+import net.minecraft.util.math.random.Random;
+import net.minecraft.world.TestableWorld;
 import net.minecraft.world.gen.feature.ConfiguredFeature;
 import net.minecraft.world.gen.feature.Feature;
 import net.minecraft.world.gen.feature.FeatureConfig;
 import net.minecraft.world.gen.feature.TreeFeatureConfig;
 import net.minecraft.world.gen.feature.size.TwoLayersFeatureSize;
-import net.minecraft.world.gen.foliage.BlobFoliagePlacer;
+import net.minecraft.world.gen.foliage.*;
 import net.minecraft.world.gen.stateprovider.BlockStateProvider;
+import net.minecraft.world.gen.trunk.BendingTrunkPlacer;
+import net.minecraft.world.gen.trunk.ForkingTrunkPlacer;
 import net.minecraft.world.gen.trunk.StraightTrunkPlacer;
 
 public class ModConfiguredFeatures {
@@ -24,11 +29,19 @@ public class ModConfiguredFeatures {
 
         register(context, CHORUS_KEY, Feature.TREE, new TreeFeatureConfig.Builder(
                 BlockStateProvider.of(ModBlocks.CHORUS_LOG),
-                new StraightTrunkPlacer(3, 4, 2),
+                new ForkingTrunkPlacer(
+                        2,
+                        2,
+                        3
+                ),
 
                 BlockStateProvider.of(ModBlocks.CHORUS_LEAVES),
-                new BlobFoliagePlacer(ConstantIntProvider.create(3), ConstantIntProvider.create(1), 2),
 
+                new BlobFoliagePlacer(
+                        ConstantIntProvider.create(2),
+                        ConstantIntProvider.create(0),
+                        1
+                ),
                 new TwoLayersFeatureSize(1, 0, 2)).build());
 
     }

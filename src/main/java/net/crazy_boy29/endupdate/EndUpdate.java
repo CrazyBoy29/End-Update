@@ -5,11 +5,11 @@ import net.crazy_boy29.endupdate.entity.ModEntities;
 import net.crazy_boy29.endupdate.entity.custom.EndButeEntity;
 import net.crazy_boy29.endupdate.item.ModItemGroups;
 import net.crazy_boy29.endupdate.item.ModItems;
+import net.crazy_boy29.endupdate.world.gen.ModWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.fabricmc.fabric.api.registry.StrippableBlockRegistry;
-import net.minecraft.block.FireBlock;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -24,6 +24,8 @@ public class EndUpdate implements ModInitializer {
         ModItemGroups.registerModItemGroups();
 
         ModEntities.registerModEntities();
+
+        ModWorldGeneration.generateModWorldGen();
 
         FabricDefaultAttributeRegistry.register(ModEntities.END_BRUTE, EndButeEntity.createAttributes());
 
