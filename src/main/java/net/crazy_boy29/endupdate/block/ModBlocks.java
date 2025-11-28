@@ -76,8 +76,7 @@ public class ModBlocks {
             new LeavesBlock(AbstractBlock.Settings.copy(Blocks.OAK_LEAVES)));
 
     public static final Block CHORUS_SAPLING = registerBlock("chorus_sapling",
-            new SaplingBlock(ModSaplingGenerator.CHORUS, AbstractBlock.Settings.copy(Blocks.OAK_SAPLING)));
-
+            new ChorusSaplingBlock(ModSaplingGenerators.CHORUS, AbstractBlock.Settings.copy(Blocks.OAK_SAPLING)));
 
 
     public static final Block END_SOIL_BRICKS_STAIRS = registerBlock("end_soil_bricks_stairs",
