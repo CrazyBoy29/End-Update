@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "minecraft:end_highlands",
-    "minecraft:end_midlands"
+    "minecraft:end_midlands",
+    "endupdate:soil_land",
+    "endupdate:end_wilds"
   ]
 }

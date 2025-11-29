@@ -2,6 +2,7 @@ package net.crazy_boy29.endupdate.world.biome;
 
 import net.crazy_boy29.endupdate.EndUpdate;
 import net.crazy_boy29.endupdate.entity.ModEntities;
+import net.crazy_boy29.endupdate.world.ModPlacedFeatures;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.SpawnGroup;
@@ -33,7 +34,7 @@ public class ModBiomes {
     public static void globalENDGeneration(GenerationSettings.LookupBackedBuilder builder) {
 
         builder.feature(GenerationStep.Feature.SURFACE_STRUCTURES, EndPlacedFeatures.END_GATEWAY_RETURN);
-        builder.feature(GenerationStep.Feature.VEGETAL_DECORATION, EndPlacedFeatures.CHORUS_PLANT);
+        // builder.feature(GenerationStep.Feature.VEGETAL_DECORATION, ModPlacedFeatures.CHORUS_PLACED_KEY);
 
 
     }
