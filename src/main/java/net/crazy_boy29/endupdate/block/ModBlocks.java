@@ -1,6 +1,7 @@
 package net.crazy_boy29.endupdate.block;
 
 import net.crazy_boy29.endupdate.EndUpdate;
+import net.crazy_boy29.endupdate.block.custom.ChorusSaplingBlock;
 import net.crazy_boy29.endupdate.block.custom.EndLanternBlock;
 import net.crazy_boy29.endupdate.world.tree.ModSaplingGenerator;
 import net.fabricmc.fabric.api.block.v1.FabricBlock;
@@ -76,7 +77,7 @@ public class ModBlocks {
             new LeavesBlock(AbstractBlock.Settings.copy(Blocks.OAK_LEAVES)));
 
     public static final Block CHORUS_SAPLING = registerBlock("chorus_sapling",
-            new ChorusSaplingBlock(ModSaplingGenerators.CHORUS, AbstractBlock.Settings.copy(Blocks.OAK_SAPLING)));
+            new ChorusSaplingBlock(ModSaplingGenerator.CHORUS, AbstractBlock.Settings.copy(Blocks.OAK_SAPLING)));
 
 
     public static final Block END_SOIL_BRICKS_STAIRS = registerBlock("end_soil_bricks_stairs",

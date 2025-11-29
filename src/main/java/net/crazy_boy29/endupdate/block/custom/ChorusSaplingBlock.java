@@ -1,12 +1,13 @@
 package net.crazy_boy29.endupdate.block.custom;
 
+import net.crazy_boy29.endupdate.block.ModBlocks;
 import net.minecraft.block.*;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.BlockView;
 
 public class ChorusSaplingBlock extends SaplingBlock {
 
-    public ChorusSaplingBlock(SaplingGenerator generator, AbstractBlock.Settings settings, Block block) {
+    public ChorusSaplingBlock(SaplingGenerator generator, AbstractBlock.Settings settings) {
         super(generator, settings);
     }
 
