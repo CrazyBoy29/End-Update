@@ -12,8 +12,8 @@ public class ModTerrablenderAPI implements TerraBlenderApi {
 
         SurfaceRuleManager.addSurfaceRules(SurfaceRuleManager.RuleCategory.END, EndUpdate.MOD_ID, ModMaterialRules.makeRules());
 
-        EndBiomeRegistry.registerMidlandsBiome(ModBiomes.END_WILDS, 3);
-        EndBiomeRegistry.registerHighlandsBiome(ModBiomes.END_WILDS, 1);
+        EndBiomeRegistry.registerMidlandsBiome(ModBiomes.END_WILDS, 4);
+        EndBiomeRegistry.registerHighlandsBiome(ModBiomes.END_WILDS, 2);
         EndBiomeRegistry.registerMidlandsBiome(ModBiomes.SOIL_LAND, 1);
         EndBiomeRegistry.registerHighlandsBiome(ModBiomes.SOIL_LAND, 3);
 

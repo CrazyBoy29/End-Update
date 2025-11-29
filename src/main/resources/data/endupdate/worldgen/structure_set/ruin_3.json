@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "endupdate:ruin_3",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 35,
+    "separation": 15,
+    "salt": 173466732
+  }
+}
