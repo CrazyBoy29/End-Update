@@ -27,19 +27,21 @@ public class EndBruteModel<T extends EndButeEntity> extends SinglePartEntityMode
         ModelPartData modelPartData = modelData.getRoot();
         ModelPartData end_brute = modelPartData.addChild("end_brute", ModelPartBuilder.create(), ModelTransform.pivot(0.0F, 24.0F, 0.0F));
 
-        ModelPartData body = end_brute.addChild("body", ModelPartBuilder.create().uv(32, 36).cuboid(-6.0F, 0.0F, -2.0F, 12.0F, 17.0F, 4.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, -39.0F, 0.0F));
+        ModelPartData left_leg = end_brute.addChild("left_leg", ModelPartBuilder.create().uv(26, 49).cuboid(-1.0F, 0.0F, -1.0F, 3.0F, 30.0F, 2.0F, new Dilation(0.0F)), ModelTransform.pivot(2.0F, -30.0F, 0.0F));
 
-        ModelPartData head = end_brute.addChild("head", ModelPartBuilder.create().uv(0, 0).cuboid(-5.0F, -9.0F, -5.0F, 10.0F, 9.0F, 9.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, -39.0F, 0.0F));
+        ModelPartData body = end_brute.addChild("body", ModelPartBuilder.create().uv(1, 1).cuboid(-8.0F, -4.0F, -3.0F, 16.0F, 21.0F, 7.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, -39.0F, 0.0F));
 
-        ModelPartData headwear = end_brute.addChild("headwear", ModelPartBuilder.create().uv(0, 18).cuboid(-5.0F, -9.0F, -4.0F, 10.0F, 9.0F, 9.0F, new Dilation(-0.5F)), ModelTransform.pivot(0.0F, -39.0F, 0.0F));
+        ModelPartData head = end_brute.addChild("head", ModelPartBuilder.create().uv(0, 29).cuboid(-7.0F, -17.0F, -5.0F, 12.0F, 10.0F, 10.0F, new Dilation(0.0F))
+                .uv(44, 29).cuboid(-7.0F, -8.0F, -7.0F, 12.0F, 1.0F, 12.0F, new Dilation(0.0F))
+                .uv(48, 0).cuboid(-7.0F, -8.0F, -7.0F, 12.0F, 1.0F, 1.0F, new Dilation(0.0F)), ModelTransform.pivot(0.0F, -36.0F, 0.0F));
 
-        ModelPartData right_arm = end_brute.addChild("right_arm", ModelPartBuilder.create().uv(0, 36).cuboid(-5.0F, -2.0F, -2.0F, 4.0F, 36.0F, 4.0F, new Dilation(0.0F)), ModelTransform.pivot(-5.0F, -37.0F, 0.0F));
+        ModelPartData right_arm = end_brute.addChild("right_arm", ModelPartBuilder.create().uv(44, 42).cuboid(-7.0F, -5.0F, -2.0F, 4.0F, 36.0F, 4.0F, new Dilation(0.0F))
+                .uv(60, 67).cuboid(-8.0F, 22.0F, -3.0F, 6.0F, 9.0F, 6.0F, new Dilation(0.0F)), ModelTransform.pivot(-5.0F, -37.0F, 0.0F));
 
-        ModelPartData left_arm = end_brute.addChild("left_arm", ModelPartBuilder.create().uv(16, 36).cuboid(1.0F, -2.0F, -2.0F, 4.0F, 36.0F, 4.0F, new Dilation(0.0F)), ModelTransform.pivot(5.0F, -37.0F, 0.0F));
+        ModelPartData left_arm = end_brute.addChild("left_arm", ModelPartBuilder.create().uv(0, 49).cuboid(3.0F, -5.0F, -2.0F, 4.0F, 36.0F, 4.0F, new Dilation(0.0F))
+                .uv(60, 42).cuboid(2.0F, 22.0F, -3.0F, 6.0F, 9.0F, 6.0F, new Dilation(0.0F)), ModelTransform.pivot(5.0F, -37.0F, 0.0F));
 
-        ModelPartData right_leg = end_brute.addChild("right_leg", ModelPartBuilder.create().uv(38, 0).cuboid(-2.0F, 0.0F, -1.0F, 3.0F, 30.0F, 2.0F, new Dilation(0.0F)), ModelTransform.pivot(-2.0F, -30.0F, 0.0F));
-
-        ModelPartData left_leg = end_brute.addChild("left_leg", ModelPartBuilder.create().uv(48, 0).cuboid(-1.0F, 0.0F, -1.0F, 3.0F, 30.0F, 2.0F, new Dilation(0.0F)), ModelTransform.pivot(2.0F, -30.0F, 0.0F));
+        ModelPartData right_leg = end_brute.addChild("right_leg", ModelPartBuilder.create().uv(16, 49).cuboid(-2.0F, 0.0F, -1.0F, 3.0F, 30.0F, 2.0F, new Dilation(0.0F)), ModelTransform.pivot(-2.0F, -30.0F, 0.0F));
         return TexturedModelData.of(modelData, 128, 128);
     }
     @Override
@@ -50,7 +52,11 @@ public class EndBruteModel<T extends EndButeEntity> extends SinglePartEntityMode
         this.animateMovement(EndBruteAnimations.ANIM_END_BRUTE_WALK, limbSwing, limbSwingAmount, 2f, 2.5f);
         this.updateAnimation(entity.idleAnimationState, EndBruteAnimations.ANIM_END_BRUTE_IDLE, ageInTicks, 1f);
         if (entity.isAttacking()) {
-            this.updateAnimation(entity.attackAnimationState, EndBruteAnimations.ANIM_END_BRUTE_ATTACK, ageInTicks, 1f);
+            if (entity.getRandom().nextBoolean()) {
+                this.updateAnimation(entity.attackAnimationState, EndBruteAnimations.ANIM_END_BRUTE_ATTACK, ageInTicks, 1f);
+            } else {
+                this.updateAnimation(entity.attackAnimationState, EndBruteAnimations.ANIM_END_BRUTE_ATTACKSECOND, ageInTicks, 1f);
+            }
         }
 
     }

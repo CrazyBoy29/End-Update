@@ -51,6 +51,9 @@ public class ModItemGroups {
                         entries.add(ModBlocks.END_SOIL_BRICKS_STAIRS);
                         entries.add(ModBlocks.END_SOIL_BRICKS_SLAB);
                         entries.add(ModBlocks.END_SOIL_BRICKS_WALL);
+
+                        entries.add(ModBlocks.TALL_END_GRASS);
+                        entries.add(ModBlocks.END_GRASS);
                     })
                     .build());
 

@@ -7,12 +7,17 @@ import net.minecraft.block.Block;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.Enchantments;
 import net.minecraft.item.Item;
+import net.minecraft.item.Items;
+import net.minecraft.loot.LootPool;
 import net.minecraft.loot.LootTable;
+import net.minecraft.loot.condition.MatchToolLootCondition;
 import net.minecraft.loot.entry.ItemEntry;
 import net.minecraft.loot.entry.LeafEntry;
 import net.minecraft.loot.function.ApplyBonusLootFunction;
 import net.minecraft.loot.function.SetCountLootFunction;
+import net.minecraft.loot.provider.number.ConstantLootNumberProvider;
 import net.minecraft.loot.provider.number.UniformLootNumberProvider;
+import net.minecraft.predicate.item.ItemPredicate;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.RegistryWrapper;
 
@@ -43,6 +48,20 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.CHORUS_WOOD);
         addDrop(ModBlocks.STRIPPED_CHORUS_WOOD);
         addDrop(ModBlocks.CHORUS_SAPLING);
+
+        addDrop(ModBlocks.END_GRASS, block -> LootTable.builder().pool(LootPool.builder()
+                .rolls(ConstantLootNumberProvider.create(1))
+                .conditionally(MatchToolLootCondition.builder(ItemPredicate.Builder.create()
+                        .items(Items.SHEARS))
+                )
+                .with(ItemEntry.builder(ModBlocks.END_GRASS))));
+
+        addDrop(ModBlocks.TALL_END_GRASS, block -> LootTable.builder().pool(LootPool.builder()
+                .rolls(ConstantLootNumberProvider.create(1))
+                .conditionally(MatchToolLootCondition.builder(ItemPredicate.Builder.create()
+                        .items(Items.SHEARS))
+                )
+                .with(ItemEntry.builder(ModBlocks.TALL_END_GRASS))));
 
 
         addDrop(ModBlocks.CHORUS_LEAVES, leavesDrops(ModBlocks.CHORUS_LEAVES, ModBlocks.CHORUS_SAPLING, 0.0625f));

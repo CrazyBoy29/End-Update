@@ -35,8 +35,11 @@ public class ModBiomes {
 
         builder.feature(GenerationStep.Feature.SURFACE_STRUCTURES, EndPlacedFeatures.END_GATEWAY_RETURN);
         // builder.feature(GenerationStep.Feature.VEGETAL_DECORATION, ModPlacedFeatures.CHORUS_PLACED_KEY);
+    }
+    public static void globalEndGrassGeneration(GenerationSettings.LookupBackedBuilder builder) {
 
-
+        builder.feature(GenerationStep.Feature.VEGETAL_DECORATION, ModPlacedFeatures.END_GRASS_PLACED);
+        builder.feature(GenerationStep.Feature.VEGETAL_DECORATION, ModPlacedFeatures.TALL_END_GRASS_PLACED);
     }
 
     public static Biome endWilds(Registerable<Biome> context) {
@@ -49,6 +52,7 @@ public class ModBiomes {
                 new GenerationSettings.LookupBackedBuilder(context.getRegistryLookup(RegistryKeys.PLACED_FEATURE),
                         context.getRegistryLookup(RegistryKeys.CONFIGURED_CARVER));
 
+        globalEndGrassGeneration(biomeBuilder);
         globalENDGeneration(biomeBuilder);
 
         return new Biome.Builder()
@@ -58,12 +62,12 @@ public class ModBiomes {
                 .generationSettings(biomeBuilder.build())
                 .spawnSettings(spawnBuilder.build())
                 .effects((new BiomeEffects.Builder())
-                        .waterColor(0xe82e3b)
-                        .waterFogColor(0xbf1b26)
+                        .waterColor(0x3F76E4)
+                        .waterFogColor(0x050533)
                         .skyColor(0x30c918)
                         .grassColor(0x7f03fc)
                         .foliageColor(0xd203fc)
-                        .fogColor(0x22a1e6)
+                        .fogColor(0xC0D8FF)
                         .moodSound(BiomeMoodSound.CAVE)
                         .build())
                 .build();
@@ -80,6 +84,8 @@ public class ModBiomes {
                 new GenerationSettings.LookupBackedBuilder(context.getRegistryLookup(RegistryKeys.PLACED_FEATURE),
                         context.getRegistryLookup(RegistryKeys.CONFIGURED_CARVER));
 
+        biomeBuilder.feature(GenerationStep.Feature.LOCAL_MODIFICATIONS, ModPlacedFeatures.SMALL_WATER_POND_PLACED);
+
         globalENDGeneration(biomeBuilder);
 
         return new Biome.Builder()
@@ -89,12 +95,12 @@ public class ModBiomes {
                 .generationSettings(biomeBuilder.build())
                 .spawnSettings(spawnBuilder.build())
                 .effects((new BiomeEffects.Builder())
-                        .waterColor(0xe82e3b)
-                        .waterFogColor(0xbf1b26)
+                        .waterColor(0x3F76E4)
+                        .waterFogColor(0x050533)
                         .skyColor(0x30c918)
                         .grassColor(0x7f03fc)
                         .foliageColor(0xd203fc)
-                        .fogColor(0x22a1e6)
+                        .fogColor(0xC0D8FF)
                         .moodSound(BiomeMoodSound.CAVE)
                         .build())
                 .build();

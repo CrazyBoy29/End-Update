@@ -40,7 +40,7 @@ public class EndButeEntity extends HostileEntity {
 
     public static DefaultAttributeContainer.Builder createAttributes() {
         return MobEntity.createMobAttributes()
-                .add(EntityAttributes.GENERIC_MAX_HEALTH, 65)
+                .add(EntityAttributes.GENERIC_MAX_HEALTH, 90)
                 .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.33f)
                 .add(EntityAttributes.GENERIC_ATTACK_DAMAGE, 7)
                 .add(EntityAttributes.GENERIC_FOLLOW_RANGE, 30)
@@ -60,6 +60,12 @@ public class EndButeEntity extends HostileEntity {
     private boolean attacking = false;
 
     public void setAttacking(boolean attacking) {
+        if (attacking && !this.attacking) {
+            this.attackAnimationState.start(this.age);
+        }
+        if (!attacking) {
+            this.attackAnimationState.stop();
+        }
         this.attacking = attacking;
     }
 
@@ -76,10 +82,8 @@ public class EndButeEntity extends HostileEntity {
             this.setupAnimationStates();
         }
 
-        if (this.attacking) {
-            if (this.age % 10 == 0) {
-                this.setAttacking(false);
-            }
+        if (this.isAttacking() && !this.attackAnimationState.isRunning()) {
+            this.attackAnimationState.start(this.age);
         }
 
     }

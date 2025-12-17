@@ -2,9 +2,12 @@ package net.crazy_boy29.endupdate.block;
 
 import net.crazy_boy29.endupdate.EndUpdate;
 import net.crazy_boy29.endupdate.block.custom.ChorusSaplingBlock;
+import net.crazy_boy29.endupdate.block.custom.EndGrass;
 import net.crazy_boy29.endupdate.block.custom.EndLanternBlock;
+import net.crazy_boy29.endupdate.block.custom.TallEndGrass;
 import net.crazy_boy29.endupdate.world.tree.ModSaplingGenerator;
 import net.minecraft.block.*;
+import net.minecraft.block.piston.PistonBehavior;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
@@ -56,6 +59,38 @@ public class ModBlocks {
                     .luminance(state -> 14)
                     .nonOpaque()
             ));
+
+    public static final Block TALL_END_GRASS = registerBlock(
+            "tall_end_grass",
+            new TallEndGrass(
+                    AbstractBlock.Settings.create()
+                            .mapColor(MapColor.PALE_YELLOW)
+                            .replaceable()
+                            .noCollision()
+                            .nonOpaque()
+                            .breakInstantly()
+                            .sounds(BlockSoundGroup.GRASS)
+                            .offset(AbstractBlock.OffsetType.XZ)
+                            .burnable()
+                            .pistonBehavior(PistonBehavior.DESTROY)
+            )
+    );
+
+    public static final Block END_GRASS = registerBlock(
+            "end_grass",
+            new EndGrass(
+                    AbstractBlock.Settings.create()
+                            .mapColor(MapColor.PALE_YELLOW)
+                            .replaceable()
+                            .noCollision()
+                            .nonOpaque()
+                            .breakInstantly()
+                            .sounds(BlockSoundGroup.GRASS)
+                            .offset(AbstractBlock.OffsetType.XZ)
+                            .burnable()
+                            .pistonBehavior(PistonBehavior.DESTROY)
+            )
+    );
 
 
     public static final Block CHORUS_LOG = registerBlock("chorus_log",

@@ -37,6 +37,9 @@
   "block.endupdate.end_soil_bricks_stairs": "End Soil Brick Stair",
   "block.endupdate.end_soil_bricks_slab": "End Soil Brick Slab",
 
+  "block.endupdate.end_grass": "Dry End Grass",
+  "block.endupdate.tall_end_grass": "Tall Dry End Grass",
+
   "entity.endupdate.end_brute": "End Brute",
 
   "itemgroup.endupdate.end_update_items": "End Update Items"

@@ -1,3 +1,9 @@
-// 1.21	2025-11-29T14:50:23.0893743	End Update/
+// 1.21	2025-12-17T21:20:17.7641958	End Update/
+beab5a0c3e1aea86b64a013cc2d56b4888e3528a data\endupdate\worldgen\configured_feature\small_water_pound.json
 8334ac33c6a66bd7d7c65203d8a2a6ade3e84826 data\endupdate\worldgen\placed_feature\chorus_placed.json
+f31efcf19b3a606269ba5db2ee8b974d33726c54 data\endupdate\worldgen\placed_feature\end_grass_placed.json
+b6cd85d11df6c373fb10e3587db41f06fbe2fa74 data\endupdate\worldgen\configured_feature\tall_end_grass.json
+b269958e72e32f9111a5c148adb8dd9a03fae9f1 data\endupdate\worldgen\placed_feature\tall_end_grass_placed.json
+7bc4072bce70579c711ef107700ffcdc439084e7 data\endupdate\worldgen\placed_feature\small_water_pond_placed.json
+c1b590cd25313e84afdba9eb6d73da5abfae909b data\endupdate\worldgen\configured_feature\end_grass.json
 7af4be2f1bc17c484d8f8b75f17780957c43997a data\endupdate\worldgen\configured_feature\chorus.json

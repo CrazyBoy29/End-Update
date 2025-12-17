@@ -36,6 +36,10 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(ItemTags.SHOVELS)
                 .add(ModItems.ENDERITE_SHOVEL);
 
+        getOrCreateTagBuilder(ItemTags.FLOWERS)
+                .add(ModBlocks.TALL_END_GRASS.asItem())
+                .add(ModBlocks.END_GRASS.asItem())
+        ;
         getOrCreateTagBuilder(ItemTags.LOGS_THAT_BURN)
                 .add(ModBlocks.CHORUS_LOG.asItem())
                 .add(ModBlocks.STRIPPED_CHORUS_LOG.asItem())

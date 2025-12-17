@@ -46,7 +46,7 @@ public class ModItems {
                     .maxDamage(ArmorItem.Type.HELMET.getMaxDamage(41))));
 
     public static final Item END_BRUTE_SPAWN_EGG = registerItem("end_brute_spawn_egg",
-            new SpawnEggItem(ModEntities.END_BRUTE, 0xFFFFFF, 0xFEAAFF, new Item.Settings()));
+            new SpawnEggItem(ModEntities.END_BRUTE, 0x000000, 0xFEAAFF, new Item.Settings()));
 
 
     private static Item registerItem(String name, Item item) {

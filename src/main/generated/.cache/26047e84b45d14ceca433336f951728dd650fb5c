@@ -1,9 +1,10 @@
-// 1.21	2025-11-29T14:50:23.0913781	End Update/Tags for minecraft:item
+// 1.21	2025-12-17T21:20:17.7651957	End Update/Tags for minecraft:item
 070e1366d6e9b12b9a4cf907d6eb78ff6b60dac6 data\minecraft\tags\item\trimmable_armor.json
 7d5855ffc87dff2f2adf87ae124f9c3342e9c672 data\minecraft\tags\item\axes.json
 5753f90737dc817613e5f3277e52e423ee5f7c47 data\minecraft\tags\item\logs_that_burn.json
 82732c43f70f7e6f3e4e19199392cc5ed101d50d data\minecraft\tags\item\hoes.json
 ac202e27ad7565bbeaab6adf44ea25a669603389 data\minecraft\tags\item\shovels.json
+8a2ae9ffcb6b4e8a351b2c9337d3b6069ee9b8a9 data\minecraft\tags\item\flowers.json
 76cfb1d49748820812b9ee418a2ebe491e74f86f data\minecraft\tags\item\swords.json
 60d4d5fa62b2287b75ed4265c3549b4ea00f1167 data\minecraft\tags\item\planks.json
 b703ccb5e53cb9d580cd5e04db94ce25f76d8f7c data\minecraft\tags\item\pickaxes.json

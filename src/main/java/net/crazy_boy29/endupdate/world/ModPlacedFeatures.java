@@ -8,13 +8,20 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.util.Identifier;
 import net.minecraft.world.gen.feature.*;
+import net.minecraft.world.gen.placementmodifier.BiomePlacementModifier;
 import net.minecraft.world.gen.placementmodifier.PlacementModifier;
+import net.minecraft.world.gen.placementmodifier.RarityFilterPlacementModifier;
+import net.minecraft.world.gen.placementmodifier.SquarePlacementModifier;
 
 import java.util.List;
 
 public class ModPlacedFeatures {
 
     public static final RegistryKey<PlacedFeature> CHORUS_PLACED_KEY = registerKey("chorus_placed");
+    public static final RegistryKey<PlacedFeature> END_GRASS_PLACED = registerKey("end_grass_placed");
+    public static final RegistryKey<PlacedFeature> TALL_END_GRASS_PLACED = registerKey("tall_end_grass_placed");
+
+    public static final RegistryKey<PlacedFeature> SMALL_WATER_POND_PLACED = registerKey("small_water_pond_placed");
 
     public static void bootstrap(Registerable<PlacedFeature> context) {
         var configuredFeatures = context.getRegistryLookup(RegistryKeys.CONFIGURED_FEATURE);
@@ -22,6 +29,30 @@ public class ModPlacedFeatures {
         register(context, CHORUS_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.CHORUS_KEY),
                 VegetationPlacedFeatures.treeModifiersWithWouldSurvive(
                         PlacedFeatures.createCountExtraModifier(2, 0.1f, 2), ModBlocks.CHORUS_SAPLING));
+
+
+        register(context, END_GRASS_PLACED,
+                configuredFeatures.getOrThrow(ModConfiguredFeatures.END_GRASS_PATCH),
+                RarityFilterPlacementModifier.of(15),
+                SquarePlacementModifier.of(),
+                PlacedFeatures.WORLD_SURFACE_WG_HEIGHTMAP,
+                BiomePlacementModifier.of()
+        );
+
+        register(context, TALL_END_GRASS_PLACED,
+                configuredFeatures.getOrThrow(ModConfiguredFeatures.TALL_END_GRASS_PATCH),
+                RarityFilterPlacementModifier.of(10),
+                SquarePlacementModifier.of(),
+                PlacedFeatures.WORLD_SURFACE_WG_HEIGHTMAP,
+                BiomePlacementModifier.of()
+        );
+
+        register(context, SMALL_WATER_POND_PLACED, configuredFeatures.getOrThrow(ModConfiguredFeatures.SMALL_WATER_POND),
+                RarityFilterPlacementModifier.of(5),
+                SquarePlacementModifier.of(),
+                PlacedFeatures.WORLD_SURFACE_WG_HEIGHTMAP,
+                BiomePlacementModifier.of()
+        );
 
     }
 

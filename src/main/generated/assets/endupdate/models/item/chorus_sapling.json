@@ -1,3 +1,6 @@
 {
-  "parent": "endupdate:block/chorus_sapling"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "endupdate:block/chorus_sapling"
+  }
 }

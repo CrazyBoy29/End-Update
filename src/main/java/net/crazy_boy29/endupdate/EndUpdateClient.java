@@ -21,6 +21,8 @@ public class EndUpdateClient implements ClientModInitializer {
         EntityRendererRegistry.register(ModEntities.END_BRUTE, EndBruteRenderer::new);
 
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CHORUS_SAPLING, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.END_GRASS, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.TALL_END_GRASS, RenderLayer.getCutout());
 
 
     }

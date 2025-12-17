@@ -2,7 +2,7 @@
   "carvers": {},
   "downfall": 0.0,
   "effects": {
-    "fog_color": 2269670,
+    "fog_color": 12638463,
     "foliage_color": 13763580,
     "grass_color": 8324092,
     "mood_sound": {
@@ -12,8 +12,8 @@
       "tick_delay": 6000
     },
     "sky_color": 3197208,
-    "water_color": 15216187,
-    "water_fog_color": 12524326
+    "water_color": 4159204,
+    "water_fog_color": 329011
   },
   "features": [
     [],
@@ -22,6 +22,14 @@
     [],
     [
       "minecraft:end_gateway_return"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "endupdate:end_grass_placed",
+      "endupdate:tall_end_grass_placed"
     ]
   ],
   "has_precipitation": false,

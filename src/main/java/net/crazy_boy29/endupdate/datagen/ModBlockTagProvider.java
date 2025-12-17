@@ -29,6 +29,9 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
 
         ;
 
+        getOrCreateTagBuilder(BlockTags.SMALL_FLOWERS).add(ModBlocks.END_GRASS);
+        getOrCreateTagBuilder(BlockTags.TALL_FLOWERS).add(ModBlocks.TALL_END_GRASS);
+
         getOrCreateTagBuilder(BlockTags.WALLS).add(ModBlocks.END_SOIL_BRICKS_WALL);
 
         getOrCreateTagBuilder(BlockTags.LOGS_THAT_BURN)
